@@ -10,6 +10,10 @@
     "darwin-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSzRVV0hZN2ZxS29tNVVIeHBlL3pFVDdZS0lWSkhKWE9QckZ5SzZ4U2p3MGJKMExMeWlHWlppaDBocUJEZ1lwSGY1R0F4d2dSUlcvQ0Q4KyszQ3I4UVNVWFZ1WU1ySkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODMzNDg0CWZpbGU6QmV0aGxlaGVtIFByZXNlbnRlci5hcHAudGFyLmd6CXZlcnNpb246MC40NC4xClB2b1FqV3FIYmdtay80eVg5ZjdBVU1hb3hMR2I4QkhOdlpNZXJENTI5dWNLeDgwQlo5ZDlnY0ZjYmhDZ1F5UHEwQUZOcU5NYmNTOWFPRTU1Ti9lSkJBPT0K",
       "url": "https://github.com/wsgutnik/bethlehem-presenter-releases/releases/download/v0.44.1/Bethlehem-Presenter_universal.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSzRVV0hZN2ZxS29DcHE2UEw3K05KbzRiMVREOHY2dmR6VjNXTEN1QStiaXNCb05VbnVoRFpnUFF6cnVnWE5tWjEvbVhpelppYXYrUUowU1l2T1ZOalpsV2p4OVJTa1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODM0MzI5CWZpbGU6QmV0aGxlaGVtIFByZXNlbnRlcl8wLjQ0LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNDQuMQphendGZGFtWDk3dlE1WkZvaEoraTlsTllES2dWdlVudkJZY0VzTmhEN3VDNm45bkRxbmgzSkU3WldaTlZ1a0RyTXQ0R09RZEkyU2tjdGxndkU2cm5Bdz09Cg==",
+      "url": "https://github.com/wsgutnik/bethlehem-presenter-releases/releases/download/v0.44.1/Bethlehem-Presenter_x64-setup.exe"
     }
   }
 }
